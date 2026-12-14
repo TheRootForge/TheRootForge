@@ -1,16 +1,27 @@
-## Hi there 👋
+```
+ _____ _          ___           _ ___                 
+|_   _| |_  ___  | _ \___  ___| |_| __|__ _ _ __ _ ___ 
+  | | | ' \/ -_) |   / _ \/ _ \  _| _/ _ \ '_/ _` / -_)
+  |_| |_||_\___| |_|_\___/\___/\__|_|\___/_| \__, \___|
+                                              |___/     
+```
 
-<!--
-**TheRootForge/TheRootForge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📚 Currently Studying
 
-Here are some ideas to get you started:
+I'm learning hands-on using:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **TryHackMe (THM)**: guided rooms and learning paths
+- **Hack The Box (HTB)**: labs and machines to practice
+
+## 🎯 Interests
+
+- **Penetration Testing**
+- **Web Penetration Testing**
+- **Bug Bounty**
+- **CTFs (Capture The Flag)**
+- **Linux**
+
+## 🚀 Goal
+
+Building my skills step by step and documenting what I learn along the way.
+
